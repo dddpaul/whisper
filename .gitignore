@@ -1,0 +1,14 @@
+# Ralph / Claude
+.claude/
+.DS_Store
+*.env
+
+# Audio files
+*.wav
+*.m4a
+*.mp3
+
+# Python
+__pycache__/
+*.pyc
+.venv/

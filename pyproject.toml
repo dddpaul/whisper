@@ -1,0 +1,25 @@
+[project]
+name = "speech-to-text"
+version = "0.1.0"
+description = "Speech-to-text transcription with speaker diarization using WhisperX"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "python-dotenv>=1.2.1",
+    "whisperx",
+]
+
+[tool.uv]
+override-dependencies = [
+    "torchcodec; sys_platform == 'linux' and platform_machine != 'aarch64'",
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.4",
+]
